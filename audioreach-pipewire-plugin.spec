@@ -1,9 +1,9 @@
 %global debug_package %{nil}
-%global vertag     v1.0.3
-%global vertag_dir 1.0.3
+%global vertag     v1.1.1
+%global vertag_dir 1.1.1
 
 Name:           audioreach-pipewire-plugin
-Version:        1.0.3
+Version:        1.1.1
 Release:        1%{?dist}
 Summary:        PipeWire plugin for AudioReach audio framework
 License:        BSD-3-Clause
@@ -62,6 +62,12 @@ rm -f %{buildroot}%{_libdir}/libpipewire-module-pal.so
 %{_datadir}/wireplumber/scripts/90-device-detection.lua
 
 %changelog
+* Fri Dec 11 2026 Febin Francis <ffrancis@qti.qualcomm.com> - 1.1.1-1
+- Update to 1.1.1
+- Add sink nodes and mapping for AUX_DIGITAL_1 (DP1)
+- Add FNN+ DOA polling via PipeWire metadata
+- Add RAW capture stream support and set the priority of the default source and sink
+
 * Tue Oct 27 2026 Febin Francis <ffrancis@qti.qualcomm.com> - 1.0.3-1
 - Update to 1.0.3
 - Add SVA voice-UI and MP3 compress offload support
